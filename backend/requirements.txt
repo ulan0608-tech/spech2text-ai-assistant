@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pydantic-settings
+langchain>=0.3.0
+langchain-openai
+langchain-community
+openai
+playwright
+python-dotenv
+faster-whisper
+edge-tts
+aiofiles
